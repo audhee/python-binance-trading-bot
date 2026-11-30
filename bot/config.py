@@ -5,6 +5,7 @@ from bot.exceptions import ConfigurationError
 # Load environment variables from .env file
 load_dotenv()
 
+#
 class Config:
     def __init__(self):
         self.api_key = os.getenv("BINANCE_API_KEY")
